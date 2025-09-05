@@ -1,0 +1,3 @@
+This is an Example of the Reader and Writer Stream
+"Hello World"
+last Line
